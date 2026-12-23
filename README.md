@@ -1,7 +1,7 @@
 # Thermodynamic Cycle Calculator — Ideal Gas & Aircraft Engine Cycles
 
 **Aerospace / Thermal Engineering Analysis Tool**  
-*Developed by Harsh Khambekar — B.Eng. Design and Maintenance of Aircraft Engines, Samara National Research University*
+*Developed by Harsh Khambekar — B.S. in Design and Maintenance of Aircraft Engines, Samara National Research University, Russia*
 
 ---
 
